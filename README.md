@@ -2,8 +2,6 @@
 
 **Cabinet de terrariums à composer en 3D.** Une boutique imaginaire : on choisit un bocal d'apothicaire, on y dépose mousses, fougère, galets, améthyste et champignons, on grave quelques mots dans le verre, puis on attend la nuit. La bougie s'allume, les lucioles se lèvent, les champignons se mettent à luire.
 
-**[Voir le site → metamorphoses-shop.vercel.app](https://metamorphoses-shop.vercel.app/)**
-
 > Boutique de démonstration : rien n'est vendu, aucun paiement n'est demandé.
 > Projet de la section « Lab » du [portfolio de Laura Dimitroff](https://laura-dimitroff.vercel.app/).
 
